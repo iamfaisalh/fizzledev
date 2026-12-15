@@ -65,12 +65,13 @@ export default function Hero() {
           </h1>
 
           <h2 className="text-xl sm:text-2xl md:text-3xl text-gray-300 mb-6 md:mb-8 font-light">
-            Full Stack Software Engineer
+            Senior Software Engineer
           </h2>
 
           <p className="text-base sm:text-lg md:text-xl text-gray-400 mb-8 md:mb-12 max-w-3xl mx-auto leading-relaxed px-4">
-            Building scalable web applications with modern technologies. 4+
-            years of professional experience turning ideas into reality.
+            I design, build, and ship production software across the full stack:
+            backend, frontend, databases, and cloud. 5+ years of professional
+            experience.
           </p>
 
           <div className="flex justify-center space-x-6 mb-16">
@@ -122,8 +123,8 @@ export default function Hero() {
 
             <div className="group relative">
               <a
-                href="/Faisal_Hakimi_Resume_2025.pdf"
-                download="Faisal_Hakimi_Resume_2025.pdf"
+                href="/Faisal_Hakimi_Resume.pdf"
+                download="Faisal_Hakimi_Resume.pdf"
                 className="p-3 rounded-full bg-gradient-to-r from-purple-500/20 to-pink-500/20 hover:from-purple-500/30 hover:to-pink-500/30 transition-all duration-300 hover:scale-110 block"
                 aria-label="Download Resume"
               >

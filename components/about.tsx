@@ -51,6 +51,7 @@ export default function About() {
     Frontend: [
       "React",
       "Next.js",
+      "Reflex",
       "Redux",
       "Tailwind CSS",
       "Bootstrap",
@@ -62,6 +63,7 @@ export default function About() {
       "Highcharts",
       "Recharts",
       "Plotly",
+      "MapLibre",
     ],
     Backend: [
       "Express.js",
@@ -75,8 +77,6 @@ export default function About() {
     "AI / LLMS": [
       "OpenAI",
       "Claude",
-      "LangChain",
-      "LangGraph",
       "RAG Pipelines",
       "Prompt Engineering",
       "Agentic Workflows",
@@ -86,10 +86,12 @@ export default function About() {
       "Supabase",
       "MySQL",
       "MongoDB",
+      "DynamoDB",
       "Firebase (Firestore, Auth)",
     ],
     "Cloud & DevOps": [
       "AWS",
+      "AWS Lambda",
       "Google Cloud Platform (GCP)",
       "Docker",
       "Kubernetes",
@@ -129,18 +131,6 @@ export default function About() {
       "Google Search Console",
       "Ahrefs",
     ],
-    "Soft Skills": [
-      "Communication",
-      "Collaboration",
-      "Problem-solving",
-      "Adaptability",
-      "Time Management",
-      "Leadership",
-      "Creativity",
-      "Client Management",
-      "Attention to Detail",
-      "Conflict Resolution",
-    ],
   };
 
   return (
@@ -176,25 +166,28 @@ export default function About() {
 
             <div className="flex-1 text-left">
               <p className="text-base md:text-lg text-gray-400 leading-relaxed mb-6">
-                Passionate full stack software engineer with 4+ years of
-                professional experience and over 7 years of coding experience.
-                Graduated in 2022 with a B.S. in Computer Science from San
-                Francisco State University. Proven ability to ship fast and own
-                end-to-end systems, from backend APIs and authentication flows
-                to responsive UIs and design systems.
+                I&apos;m a senior full stack software engineer with 5+ years of
+                experience owning production software end to end, from data
+                models and APIs to the interface people use.
               </p>
               <p className="text-base md:text-lg text-gray-400 leading-relaxed mb-6">
-                Built a production-ready RAG MVP solo in 3 weeks for a stealth
-                startup, helping secure funding and pilot users. Recent work
-                includes performance optimization (Core Web Vitals and SEO),
-                multi-region CMS integrations, and AI agentic workflows.
+                At TotalEnergies I work on PowerSage, an energy management
+                platform for commercial solar and battery storage. I built its
+                fleet monitoring portal from zero to one and led a redesign of
+                the battery model behind the simulations used to size storage
+                for customers.
               </p>
-              <p className="text-lg text-gray-400 leading-relaxed">
-                When I'm not coding, you'll find me experimenting with new
-                technologies, exploring nature, capturing moments through
-                photography, trying new foods, lifting weights, watching sports,
-                working on cars, and gaming. I'm also a huge animal lover,
-                especially cats.
+              <p className="text-base md:text-lg text-gray-400 leading-relaxed mb-6">
+                Before that I was a founding engineer at two startups. At one, I
+                shipped a RAG-based document search product solo in three weeks,
+                which helped the founders secure funding. At the other, I built
+                payments, real-time messaging, and automated testing for a
+                healthcare compliance product.
+              </p>
+              <p className="text-base md:text-lg text-gray-400 leading-relaxed">
+                I work mostly in Python, TypeScript, and React, and I&apos;m
+                comfortable across backend, frontend, databases, and cloud
+                infrastructure.
               </p>
             </div>
           </div>
@@ -216,9 +209,6 @@ export default function About() {
                   <div className="flex justify-between items-center mb-3">
                     <span className="text-lg font-semibold text-white">
                       {skill.name}
-                    </span>
-                    <span className="text-sm text-gray-400 bg-gray-800/50 px-3 py-1 rounded-full">
-                      {skill.level / 10} / 10
                     </span>
                   </div>
                   <div className="relative h-3 bg-gray-800 rounded-full overflow-hidden">

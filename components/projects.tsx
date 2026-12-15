@@ -24,7 +24,8 @@ interface Project {
 const projects: Project[] = [
   {
     title: "AI Image Generation Studio",
-    description: "Generate and modify LinkedIn style B2B advertisement images.",
+    description:
+      "A web app for generating and editing LinkedIn-style B2B advertisement images from text prompts. Built with the OpenAI image API.",
     tech: [
       "OpenAI (gpt-image-1)",
       "Next.js",
@@ -48,7 +49,7 @@ const projects: Project[] = [
   {
     title: "Financial App",
     description:
-      "Buy and sell stocks with the ability to search stocks, see live data with an interactive chart, and also analyze your portfolio using AI.",
+      "Stock trading simulator with stock search, live prices on an interactive chart, and AI-assisted portfolio analysis.",
     tech: [
       "Python",
       "Flask",
@@ -68,7 +69,7 @@ const projects: Project[] = [
   {
     title: "ChoiceHub",
     description:
-      "A platform where friends can vote on various types of nearby places, from dining options to other locations of interest. Users select categories, cast their votes, and view real-time results, making group decisions easy and enjoyable.",
+      "A group decision app where friends vote on nearby places, from restaurants to other spots, and watch results update in real time.",
     tech: [
       "Next.js",
       "Tailwind CSS",
@@ -84,7 +85,7 @@ const projects: Project[] = [
   {
     title: "Streamify",
     description:
-      "Connect your Spotify account and view data and analytics on the dashboard.",
+      "Full stack dashboard that connects to a Spotify account and displays listening data and analytics.",
     tech: [
       "React",
       "TypeScript",
@@ -117,7 +118,7 @@ const projects: Project[] = [
   {
     title: "UNO",
     description:
-      "The card game, UNO. Some features include accounts, game lobbies, game chat, and leaderboards. TODO: Mobile responsive.",
+      "The card game, UNO. Some features include accounts, game lobbies, game chat, and leaderboards.",
     tech: ["Node/Express.js", "Handlebars", "PostgreSQL", "AWS S3"],
     images: [`${IMAGES_PATH}/Uno/slide1.png`],
     github: `${GITHUB_URL}/term-project-uno-forked`,

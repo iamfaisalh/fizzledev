@@ -36,12 +36,12 @@ export default function Contact() {
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
               <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
-                Let's Work Together
+                Get in Touch
               </span>
             </h2>
             <p className="text-lg text-gray-400 max-w-3xl mx-auto">
-              Ready to bring your ideas to life? Let's discuss your next project
-              and create something amazing together.
+              Have a question or want to connect? Reach out through any of the
+              options below.
             </p>
           </div>
 
