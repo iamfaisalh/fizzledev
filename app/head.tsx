@@ -19,9 +19,9 @@ export default function Head() {
             "@context": "https://schema.org",
             "@type": "Person",
             name: "Faisal Hakimi",
-            jobTitle: "Full Stack Software Engineer",
+            jobTitle: "Senior Software Engineer",
             description:
-              "Full Stack Software Engineer with 4+ years of experience building scalable web applications",
+              "Senior full stack software engineer with 5+ years of experience building production software end to end in Python, TypeScript, and React.",
             url: SITE_URL,
             image: `${SITE_URL}/images/fizzledev-logo.png`,
             sameAs: [GITHUB_URL, LINKEDIN_URL],
@@ -54,7 +54,7 @@ export default function Head() {
             name: "FizzleDev",
             url: SITE_URL,
             description:
-              "Faisal Hakimi's personal portfolio showcasing full stack engineering work, projects, and AI-powered solutions.",
+              "The portfolio of Faisal Hakimi, senior full stack software engineer: skills, experience, and projects.",
             image: `${SITE_URL}/images/fizzledev-logo.png`,
             publisher: {
               "@type": "Person",

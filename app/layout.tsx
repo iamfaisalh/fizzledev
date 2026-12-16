@@ -10,22 +10,19 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Faisal Hakimi - Full Stack Software Engineer | FizzleDev",
+  title: "Faisal Hakimi | Senior Software Engineer",
   description:
-    "Full Stack Software Engineer with 4+ years of experience building scalable web applications. Specializing in React, Next.js, TypeScript, Node.js, and AI-powered solutions.",
+    "Senior full stack software engineer with 5+ years of experience building production software end to end in Python, TypeScript, and React.",
   keywords: [
     "Faisal Hakimi",
-    "Full Stack Developer",
-    "Software Engineer",
-    "React Developer",
-    "Next.js Developer",
+    "Senior Software Engineer",
+    "Full Stack Engineer",
+    "Python",
     "TypeScript",
-    "Node.js",
-    "FizzleDev",
-    "Web Development",
-    "AI Development",
-    "Freelance Developer",
-    "San Francisco",
+    "React",
+    "Next.js",
+    "AWS",
+    "San Francisco Bay Area",
     "Portfolio",
   ],
   authors: [{ name: "Faisal Hakimi", url: SITE_URL }],
@@ -36,16 +33,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: SITE_URL,
-    siteName: "FizzleDev - Faisal Hakimi Portfolio",
-    title: "Faisal Hakimi - Full Stack Software Engineer | FizzleDev",
+    siteName: "Faisal Hakimi | Portfolio",
+    title: "Faisal Hakimi | Senior Software Engineer",
     description:
-      "Full Stack Software Engineer with 4+ years of experience building scalable web applications. Specializing in React, Next.js, TypeScript, Node.js, and AI-powered solutions.",
+      "Senior full stack software engineer with 5+ years of experience building production software end to end in Python, TypeScript, and React.",
     images: [
       {
         url: `${SITE_URL}/images/fizzledev-logo.png`,
         width: 1200,
         height: 630,
-        alt: "FizzleDev - Faisal Hakimi Portfolio",
+        alt: "Faisal Hakimi | Portfolio",
         type: "image/png",
       },
       {
@@ -59,9 +56,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Faisal Hakimi - Full Stack Software Engineer | FizzleDev",
+    title: "Faisal Hakimi | Senior Software Engineer",
     description:
-      "Full Stack Software Engineer with 4+ years of experience building scalable web applications. Specializing in React, Next.js, TypeScript, Node.js, and AI-powered solutions.",
+      "Senior full stack software engineer with 5+ years of experience building production software end to end in Python, TypeScript, and React.",
     images: [`${SITE_URL}/images/fizzledev-logo.png`],
   },
   robots: {

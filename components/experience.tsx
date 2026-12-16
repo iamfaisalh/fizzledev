@@ -34,47 +34,32 @@ export default function Experience() {
           title: "Senior Software Engineer",
           period: "Sep 2025 – Present",
           highlights: [
-            "Software Engineer on the PowerSage team, maintaining and enhancing a commercial and industrial energy management platform that controls behind-the-meter battery storage and PV systems to improve efficiency and deliver cost savings.",
-          ],
-        },
-      ],
-    },
-    {
-      company: "FizzleDev",
-      location: "Concord, CA",
-      totalPeriod: "Feb 2024 – Present",
-      color: "from-pink-400 to-purple-600",
-      positions: [
-        {
-          title: "Founder & Full Stack Engineer",
-          period: "Feb 2024 – Present",
-          highlights: [
-            "Built a financial workflow tool for a nonprofit, automating donation and membership tracking.",
-            "Delivered critical product features for stealth startup clients under aggressive timelines, including secure auth, RBAC, and CMS-driven pages, helping accelerate MVP launches and investor demos.",
+            "Built a fleet monitoring portal from zero to one: an installable web app in Python (Reflex) with live site health, telemetry, role-based access, and single sign-on for staff and customers.",
+            "Led a redesign of the battery model behind the simulations used to size storage for customer proposals, and migrated thousands of existing simulations to production.",
+            "Develop the shared Python backend across the platform, including data models, APIs, and AWS Lambda services.",
           ],
         },
       ],
       description:
-        "FizzleDev is my freelance dev practice focused on improving and building performant web apps and tools for clients, using modern technologies and frameworks.",
+        "Senior Software Engineer on PowerSage, an energy management platform for commercial solar and battery storage.",
     },
     {
       company: "Aletha Health",
       location: "Walnut Creek, CA",
       totalPeriod: "Jan 2025 – Aug 2025",
-      color: "from-purple-400 to-pink-400",
+      color: "from-pink-400 to-purple-600",
       positions: [
         {
           title: "Software Engineer",
           period: "Jan 2025 – Aug 2025",
           highlights: [
-            "Solely led performance optimizations that, for the first time in company history, passed Core Web Vitals on both mobile and desktop, raising scores from 33 to 88 (mobile) and 70 to 100 (desktop).",
-            "Boosted search visibility with a dynamic XML sitemap and region-aware hreflang tags. Audited crawl issues and tracked indexing with Google Search Console, Ahrefs, and GTM.",
-            "Transitioned CMS platforms from WordPress ACF to Storyblok and Plasmic, integrating with Shopify's GraphQL API and Next.js to streamline regional content delivery.",
-            "Designed a scalable UI system by mapping Figma Tokens (via Tokens Studio) into Tailwind CSS configuration, reducing UI drift and speeding up development.",
-            "Set up GitHub-based CI/CD pipelines for dev, UAT, and production environments using AWS, ensuring consistent and reliable deployments.",
+            "Led performance work that passed Core Web Vitals on mobile and desktop for the first time in company history, raising scores from 33 to 88 on mobile and 70 to 100 on desktop.",
+            "Migrated content from WordPress to Storyblok and Plasmic, integrated with Shopify's GraphQL API and Next.js for regional content delivery, and set up CI/CD pipelines on AWS for dev, UAT, and production.",
+            "Designed a scalable UI system by mapping Figma design tokens (Tokens Studio) into the Tailwind CSS configuration, reducing UI drift and speeding up development.",
           ],
         },
       ],
+      description: "Part-time contract role.",
     },
     {
       company: "Stealth Startup",
@@ -84,14 +69,27 @@ export default function Experience() {
       positions: [
         {
           title: "Founding Engineer",
-          period: "Feb 2024 – Present",
+          period: "Dec 2024 – May 2025",
           highlights: [
-            "Sole engineer responsible for delivering a fully functional MVP in 3 weeks, enabling the founders to secure investor funding and pilot users (university partners).",
-            "Built a Retrieval-Augmented Generation (RAG) system using OpenAI, LangChain, and Supabase to help financial aid officers query complex policy PDF documents using natural language.",
-            "Developed an AI agent with chain-of-thought reasoning to triage student emails, perform actions, and integrate with third-party systems like Banner (SIS) and PeopleSoft.",
-            "Built the entire stack in Next.js (TypeScript, React, Node.js, Tailwind CSS) with Supabase Auth for SSO and RBAC, secured via Row-Level Security (RLS).",
-            "Tuned prompts, refined chunking, and debugged hallucinations to improve answer grounding and reliability.",
-            "Leveraged GitHub and Vercel for automated deployments, preview builds, and streamlined staging-to-production flow with Next.js.",
+            "As the sole engineer, delivered a working MVP in 3 weeks that enabled the founders to secure investor funding and sign university partners as pilot users.",
+            "Built a retrieval-augmented generation (RAG) system with OpenAI and Supabase that lets financial aid officers query complex policy documents in natural language, tuning chunking and prompts to improve answer grounding.",
+            "Developed an AI agent that triages student emails, performs actions, and integrates with third-party systems including Banner and PeopleSoft.",
+            "Built the full stack in Next.js and TypeScript with Supabase Auth for SSO and role-based access, secured with row-level security.",
+          ],
+        },
+      ],
+    },
+    {
+      company: "FizzleDev",
+      location: "Concord, CA",
+      totalPeriod: "Feb 2024 – Dec 2024",
+      color: "from-pink-400 to-purple-600",
+      positions: [
+        {
+          title: "Freelance Software Engineer",
+          period: "Feb 2024 – Dec 2024",
+          highlights: [
+            "Built a pro bono financial workflow tool for a nonprofit that automates donation and membership tracking, alongside independent full stack projects in Next.js, Python, and PostgreSQL.",
           ],
         },
       ],
@@ -106,10 +104,10 @@ export default function Experience() {
           title: "Founding Engineer",
           period: "Sep 2021 – Feb 2024",
           highlights: [
-            "Built a HIPAA-aware chatbot using OpenAI Assistants API, reducing founder support workload by 40%.",
-            "Integrated Stripe Connect for B2B and B2C payments, and implemented PDF invoicing with Merge API and Adobe PDF Services.",
-            "Implemented full-stack testing with Jest and Cypress, saving 15–20 hours/week in manual QA.",
-            "Led development of a project portal and real-time messaging system combining Linear-style task flows with Slack-style chat (React, TypeScript, Tailwind CSS).",
+            "Introduced full stack testing with Jest and Cypress, saving 15 to 20 hours per week of manual QA, and built a HIPAA-aware support chatbot that cut founder support workload by 40%.",
+            "Integrated Stripe Connect for B2B and B2C payments and built PDF invoicing with Merge API and Adobe PDF Services.",
+            "Led development of a project portal and real-time messaging system combining task tracking with team chat in React, TypeScript, and Tailwind CSS.",
+            "Promoted from intern to lead engineer as the company moved from CRM to fintech to healthcare compliance.",
           ],
         },
         {
@@ -117,13 +115,11 @@ export default function Experience() {
           period: "Jan 2021 – Sep 2021",
           highlights: [
             "Built a social media automation system with scheduling for Facebook, Instagram, and Twitter, powered by Bannerbear and platform APIs.",
-            "Translated Figma wireframes into modular, reusable React components, speeding up dev handoff by 20%.",
-            "Designed and optimized database schemas in MongoDB for scalability.",
+            "Translated Figma wireframes into reusable React components, speeding up design-to-development handoff by 20%.",
+            "Designed and optimized MongoDB database schemas.",
           ],
         },
       ],
-      description:
-        "Promoted from intern to lead engineer as the company evolved from CRM to fintech to healthcare compliance. The company, MarketFly, was acquired and rebranded to Puzzl, then to Dart Health.",
     },
   ];
 
@@ -142,7 +138,7 @@ export default function Experience() {
               </span>
             </h2>
             {/* <p className="text-lg text-gray-400 max-w-3xl mx-auto">
-              4+ years of professional experience building scalable applications
+              5+ years of professional experience building scalable applications
               and leading development teams
             </p> */}
           </div>
