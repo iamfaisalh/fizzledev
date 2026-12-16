@@ -87,7 +87,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="text-lg font-semibold text-white">Location</h3>
-                  <p className="text-gray-400">San Francisco, CA</p>
+                  <p className="text-gray-400">San Francisco Bay Area, CA</p>
                 </div>
               </div>
             </div>
