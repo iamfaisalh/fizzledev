@@ -101,7 +101,7 @@ const projects: Project[] = [
   {
     title: "FizzleDev",
     description:
-      "This website you are on! Once again, FizzleDev is my freelance dev practice focused on improving and building performant web apps and tools for clients, using modern technologies and frameworks.",
+      "This website you are on! My portfolio, showcasing my skills, experience, and projects.",
     tech: [
       "Next.js",
       "TypeScript",
